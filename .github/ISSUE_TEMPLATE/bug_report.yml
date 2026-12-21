@@ -1,0 +1,65 @@
+name: Bug Report
+description: Report a reproducible bug (with optional scrubbed diagnostics bundle)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! For general questions or setup help, join our [Discord community](https://discord.gg/EmadSpC82h).
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Clear, concise description of what went wrong.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App / Release Version
+      placeholder: e.g., v0.1.2
+    validations:
+      required: true
+  - type: input
+    id: os-distro
+    attributes:
+      label: OS / Distro / Desktop Environment
+      placeholder: e.g., Fedora 41 GNOME, Arch KDE Plasma, Windows 11, macOS 15
+    validations:
+      required: true
+  - type: dropdown
+    id: session
+    attributes:
+      label: Display Session
+      options:
+        - Wayland
+        - X11
+        - Windows
+        - macOS
+        - Headless / CLI / Web
+        - Not sure / N/A
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open...
+        2. Click...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Scrubbed Diagnostics Bundle (Recommended)
+      description: Paste output from Copy / Export Diagnostics, --diagnostics, or /diag. Review briefly before submitting.
+      render: text
